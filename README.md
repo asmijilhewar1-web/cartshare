@@ -16,7 +16,7 @@ Check out the live site here: [CartShare Live](https://asmijilhewar1-web.github.
 
 ## Project Structure
 ```text
-├── cartshare.html   # Main application structure
+├── index.html   # Main application structure
 ├── cartshare.css    # Styling and layout
 ├── cartshare.js     # Cart logic, state management, and cross-tab syncing
 └── README.md        # Project documentation
